@@ -1348,4 +1348,5 @@ MD5sum: 1e030d0fadb0f3b5dc73f9da6bb8fc42
 SHA1: cbe65f0324f45da525779db704fc0d5c949048f8
 SHA256: a0e78a41d2205b21ed18ee26d1bfa2391d30c8a453063abe6f83882afa28e0b0
 Icon: file:///Library/iCloudFix8/icon.png
+Section: Tweaks
 Description: Fixes Apple Services in iOS 8.X
