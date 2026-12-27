@@ -7,8 +7,8 @@ Architectures: iphoneos-arm
 Components: main
 Description: Static architecture manifest mapping suite indices.
 MD5Sum:
- 09a7fd45a9cac4fde0d4218a48ae5001 51786 Packages
+ bf672f86e80fbbff2f776f20987ec1e9 52233 Packages
 SHA1:
- 2fad9c702f8a83e5d8c42e6db3dc6bf59c937410 51786 Packages
+ 2905a4748f2b3e00e2286a863b78e351c3b7b088 52233 Packages
 SHA256:
- 3372ed47bf90d940e3f6675ab9b76580bf1f85bd93545823508ae4e3030ef13e 51786 Packages
+ 310bc2e2ea476f341dcdf2afa9d69e031f8ec1cf95ba2fcee407b79d15385c204 52233 Packages

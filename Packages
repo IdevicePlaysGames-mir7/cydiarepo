@@ -1336,3 +1336,16 @@ SHA1: 33f8ad917717e696a23306bd2de7a616f92cfe27
 SHA256: c05c1676592941709fb835869b35e26aaa03d95e513eeb4589fc4c46fc7a7a70
 Section: Tweaks
 Description: Enhances connectivity and pairing behavior between iOS and Apple Watch.
+
+Package: com.blsrobl.icloudfix8
+Name: iCloudFix8
+Version: 0.4-beta
+Architecture: iphoneos-arm
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), firmware (<< 9.0)
+Filename: debs/iCloudFix8_0.4-beta.deb
+Size: 2879362
+MD5sum: a1b16a4742b963e265bf8fc637796bec
+SHA1: 21ccb6ef92aa041a1648b100fe6d18a0819d8cf0
+SHA256: e9551bb0e8f8af98f9cdeaeb21f4a5c997c3090039cbe5bcd11ce75cbef89f12
+Section: Tweaks
+Description: Fixes Apple Services in iOS 8.X
