@@ -1342,10 +1342,10 @@ Name: iCloudFix8
 Version: 0.4-beta
 Architecture: iphoneos-arm
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), firmware (<< 9.0)
-Filename: debs/iCloudFix8_0.4-beta.deb
-Size: 2879362
-MD5sum: a1b16a4742b963e265bf8fc637796bec
-SHA1: 21ccb6ef92aa041a1648b100fe6d18a0819d8cf0
-SHA256: e9551bb0e8f8af98f9cdeaeb21f4a5c997c3090039cbe5bcd11ce75cbef89f12
-Section: Tweaks
+Filename: debs/iCloudFix8_0_4-beta.deb
+Size: 2901232
+MD5sum: 1e030d0fadb0f3b5dc73f9da6bb8fc42
+SHA1: cbe65f0324f45da525779db704fc0d5c949048f8
+SHA256: a0e78a41d2205b21ed18ee26d1bfa2391d30c8a453063abe6f83882afa28e0b0
+Icon: file:///Library/iCloudFix8/icon.png
 Description: Fixes Apple Services in iOS 8.X
