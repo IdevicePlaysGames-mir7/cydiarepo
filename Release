@@ -8,7 +8,10 @@ Components: main
 Description: Static architecture manifest mapping suite indices.
 MD5Sum:
  bf672f86e80fbbff2f776f20987ec1e9 52233 Packages
+ 91a3cb97699840658ac3dd8e0289fc7c 17096 Packages.gz
 SHA1:
  2905a4748f2b3e00e2286a863b78e351c3b7b088 52233 Packages
+ 040ac2725700ffdaef2c948fb98339cf0640fff9 17096 Packages.gz
 SHA256:
- 310bc2e2ea476f341dcdf2afa9d69e031f8ec1cf95ba2fcee407b79d15385c204 52233 Packages
+ 310bc2e2ea476f341dcdf2afa9d69e031f8ec1cf95ba2fce407b79d15385c204 52233 Packages
+ d6be4486e6f41b9d4b0f51fe31496cd51ebd104b199cc30eacac563784141241 17096 Packages.gz
