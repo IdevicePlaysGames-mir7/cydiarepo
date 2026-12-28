@@ -1364,8 +1364,8 @@ Replaces: local.uaspinner, local.uaprobe, com.unlimapps.uaupdatetools
 Priority: optional
 Filename: debs/AppAdminPlus_1.0.deb
 Size: 895258
-MD5sum: 147d9a39bce0864949d1f03c60de50cf
+MD5sum: 147d9a39bce086494941f03c60de50cf
 SHA1: b031d788a46bb25319ec11e42e7f924938fcc7a1
-SHA256: 2144020487a52c60c853950693abec78b55ce1709c15d3ba93f05370dfcfb983
+SHA256: 2144020487a52c60c853958693abec78b55ce1709c15d3ba93f05370dfcfb983
 Icon: file:///Library/unlimapps_tweak_resources/uaupdatetools/appadminplus.png
 Description: Fixed AppAdmin and added more features.
