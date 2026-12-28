@@ -1350,3 +1350,22 @@ SHA256: a0e78a41d2205b21ed18ee26d1bfa2391d30c8a453063abe6f83882afa28e0b0
 Icon: file:///Library/iCloudFix8/icon.png
 Section: Tweaks
 Description: Fixes Apple Services in iOS 8.X
+
+Package: com.blsrobl.appadminplus
+Name: AppAdmin+
+Version: 1.0
+Section: System
+Architecture: iphoneos-arm
+Author: BLSROBL
+Maintainer: BLSROBL
+Depends: firmware (>= 7.0), mobilesubstrate
+Conflicts: it.marcocristalli.asupdatehider, local.uaspinner, local.uaprobe, com.unlimapps.uaupdatetools
+Replaces: local.uaspinner, local.uaprobe, com.unlimapps.uaupdatetools
+Priority: optional
+Filename: debs/AppAdmin+.1.0.deb
+Size: 895258
+MD5sum: 147d9a39bce0864949d1f03c60de50cf
+SHA1: b031d788a46bb25319ec11e42e7f924938fcc7a1
+SHA256: 2144020487a52c60c853950693abec78b55ce1709c15d3ba93f05370dfcfb983
+Icon: file:///Library/unlimapps_tweak_resources/uaupdatetools/appadminplus.png
+Description: Fixed AppAdmin and added more features.
