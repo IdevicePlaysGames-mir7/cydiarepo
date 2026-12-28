@@ -1,4 +1,7 @@
-* -text
 *.deb binary
-*.bz2 binary
 *.gz binary
+*.bz2 binary
+*.png binary
+*.jpg binary
+Packages text eol=lf
+Release text eol=lf
